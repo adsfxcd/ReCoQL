@@ -56,7 +56,7 @@ pip install -r requirements.txt
 
 ## Data
 
-Experiments use IEMOCAP (six classes) and CMU-MOSEI with aligned utterance-level features (audio / text / visual: 1582 / 1024 / 342 dimensions on IEMOCAP). The IEMOCAP feature file `iemocap.pkl` is available on the [Releases](../../releases) page; pass its path with `--data`. Use of the features is subject to the IEMOCAP license terms.
+Experiments use [IEMOCAP](https://sail.usc.edu/iemocap/) (six classes) and [CMU-MOSEI](http://multicomp.cs.cmu.edu/resources/cmu-mosei-dataset/) ([CMU Multimodal SDK](https://github.com/CMU-MultiComp-Lab/CMU-MultimodalSDK)) with aligned utterance-level features (audio / text / visual: 1582 / 1024 / 342 dimensions on IEMOCAP). The IEMOCAP feature file `iemocap.pkl` is available on the [Releases](../../releases) page; pass its path with `--data`. Use of the features is subject to the IEMOCAP license terms.
 
 Imbalanced missingness is simulated with modality-specific missing rates (r_A, r_L, r_V), using the six permutations of (0.3, 0.5, 0.7). Every utterance keeps at least one observed modality. Within a run, the masks are fixed and the missing inputs are zeroed.
 
